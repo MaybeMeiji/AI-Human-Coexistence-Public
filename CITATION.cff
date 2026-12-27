@@ -13,3 +13,15 @@ keywords:
   - "human-AI coexistence"
   - "institutional incentives"
   - "heterogeneous recovery"
+preferred-citation:
+  type: report
+  title: "AI-Human Coexistence: Conditions and Limits of Sustainable Coexistence"
+  authors:
+    - family-names: "Meiji"
+      given-names: "Maybe"
+  year: 2026
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25689396"
+  url: "https://doi.org/10.5281/zenodo.25689396"
+  version: "v1"

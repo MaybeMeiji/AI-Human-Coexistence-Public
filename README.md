@@ -48,6 +48,12 @@ The retained private source archives contain original text, historical versions,
 
 ## Citation and publication
 
-Suggested author name: Maybe Meiji (Meiji, M.). Versioned manuscripts are exploratory research notes, not journal publications. DOI assignment is pending. Do not interpret any AI critique as journal acceptance. The author has selected [CC BY 4.0 for original research text](LICENSE-TEXT.md). Code, data, figures, third-party content and nested archives are not covered by this notice. The stated license applies only within its defined scope. Original archives remain private pending separate clearance.
+Suggested author name: Maybe Meiji (Meiji, M.). Versioned manuscripts are exploratory research notes, not journal publications. The archival text edition was published on Zenodo on 27 December 2026.
+
+- Version v1: [10.5281/zenodo.25689396](https://doi.org/10.5281/zenodo.25689396)
+- All versions: [10.5281/zenodo.25689395](https://doi.org/10.5281/zenodo.25689395)
+- Suggested citation: Meiji, M. (2026). *AI-Human Coexistence: Conditions and Limits of Sustainable Coexistence*. Zenodo. https://doi.org/10.5281/zenodo.25689396
+
+The Zenodo deposit is a text-only archival collection (21 files), not an exact copy of the GitHub repository or a complete reproducibility package. Its archive excludes figures, code, original data and historical ZIP files. GitHub figure links are retained in the text edition. Do not interpret any AI critique as journal acceptance. The author has selected [CC BY 4.0 for original research text](LICENSE-TEXT.md). Code, data, figures, third-party content and nested archives are not covered by this notice. The stated license applies only within its defined scope. Original archives remain private pending separate clearance.
 
 [日本語の案内](README-ja.md) · [Release checklist](RELEASE-CHECKLIST.md)

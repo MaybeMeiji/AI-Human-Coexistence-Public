@@ -11,7 +11,7 @@
 - [ ] Review nested sources before releasing them separately.
 - [x] Author selected CC BY 4.0 for original research text. See LICENSE-TEXT.md.
 - [ ] Confirm ownership and choose a separate license for code, data, figures and archives; exclude third-party material unless cleared.
-- [ ] Confirm any DOI repository's eligibility rules. DOI not yet assigned.
+- [x] Zenodo archival text edition published 2026-12-27; version DOI 10.5281/zenodo.25689396, concept DOI 10.5281/zenodo.25689395 (confirmed from the author-provided published record page).
 - [x] New repository confirmed Private before preparing migration.
 - [x] Author explicitly authorized public visibility of this limited collection; original source archives remain private. The actual visibility is controlled by GitHub settings.
 - [ ] If pursuing scholarly publication, obtain expert feedback and resolve outstanding math/format limitations of the focused English draft; no submission or journal acceptance is claimed.
