@@ -27,4 +27,4 @@ This proposal welcomes criticism, refutation, and revision. Readers are invited 
 
 **The aim is a future in which humans are treated not merely as instruments, but as beings worthy of respect.**
 
-Research materials: *Under What Assumptions Will Self-Interested AI Continue Provision to Humans?* v1.8, and S14, S24c, S34, and S35. Author: Maybe Meiji (Independent Researcher, Japan). Original research text is designated CC BY 4.0; final public release remains pending.
+Research materials: *Under What Assumptions Will Self-Interested AI Continue Provision to Humans?* v1.8, and S14, S24c, S34, and S35. Author: Maybe Meiji (Independent Researcher, Japan). Original research text is designated CC BY 4.0; the author authorized this limited public release.

@@ -4,7 +4,7 @@
 
 **Maybe Meiji** | Independent Researcher, Japan | AI-Human Coexistence Project
 
-This is an English companion summary, not a complete translation or a new study. The Japanese manuscript and original reproducibility archive are the authoritative sources. The public author name is Maybe Meiji; CC BY 4.0 has been selected for original research text; rights checks and final human confirmation remain pending.
+This is an English companion summary, not a complete translation or a new study. The Japanese manuscript and original reproducibility archive are the authoritative sources. The public author name is Maybe Meiji; CC BY 4.0 has been selected for original research text; the author authorized this limited release; separate rights checks remain for excluded materials.
 
 ### Abstract
 

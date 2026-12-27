@@ -4,7 +4,7 @@
 
 Research on the conditions for sustainable human–AI coexistence.
 
-**Status: private release candidate; not peer reviewed.** This collection reports exploratory computational models and a separate policy proposal. ChatGPT contributed substantially to mathematical modeling, code, manuscript drafting and revision. Claude and Gemini provided AI-based critiques, not independent human peer review. The human author must confirm the contents, references, rights and licensing before public distribution. No claim of academic acceptance or empirical validation is made.
+**Status: exploratory research collection authorized for public release; not peer reviewed.** This collection reports exploratory computational models and a separate policy proposal. ChatGPT contributed substantially to mathematical modeling, code, manuscript drafting and revision. Claude and Gemini provided AI-based critiques, not independent human peer review. The author authorized this limited public release. Full scholarly verification and venue-specific checks remain outstanding. No claim of academic acceptance or empirical validation is made.
 
 ## Research findings
 
@@ -36,7 +36,7 @@ These supporting notes overlap the syntheses and are not independent evidence. T
 
 ## Reproducibility
 
-- Original S1–S55 v1.4 and supplementary source archives are preserved in private storage pending privacy and redistribution-rights review; they are not included in this release candidate.
+- Original S1–S55 v1.4 and supplementary source archives are preserved in private storage pending privacy and redistribution-rights review; they are not included in this collection.
 - [Numerical verification table](papers/01-institutions/numeric-verification-ja.md).
 - [Reproduction guide](reproducibility/README.md).
 
@@ -48,6 +48,6 @@ The retained private source archives contain original text, historical versions,
 
 ## Citation and publication
 
-Suggested author name: Maybe Meiji (Meiji, M.). Versioned manuscripts are unpublished research notes. DOI and publication status are pending. Do not interpret any AI critique as journal acceptance. The author has selected [CC BY 4.0 for original research text](LICENSE-TEXT.md). Code, data, figures, third-party content and nested archives are not covered by this notice. Do not redistribute publicly until rights and final author confirmation are complete.
+Suggested author name: Maybe Meiji (Meiji, M.). Versioned manuscripts are exploratory research notes, not journal publications. DOI assignment is pending. Do not interpret any AI critique as journal acceptance. The author has selected [CC BY 4.0 for original research text](LICENSE-TEXT.md). Code, data, figures, third-party content and nested archives are not covered by this notice. The stated license applies only within its defined scope. Original archives remain private pending separate clearance.
 
-[日本語の案内](README-ja.md) · [Pre-release checklist](RELEASE-CHECKLIST.md)
+[日本語の案内](README-ja.md) · [Release checklist](RELEASE-CHECKLIST.md)

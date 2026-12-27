@@ -1,6 +1,6 @@
 # AI共存仮説 — Maybe Meiji
 
-人間を尊重する合理的な条件とその限界を、仮想モデルによって探求する研究。未査読・非公開準備稿。
+人間を尊重する合理的な条件とその限界を、仮想モデルによって探求する研究。未査読の探索的研究資料（公開承認済み）。
 
 - [制度・評判・世代交代の統合稿 v1.8](papers/01-institutions/paper-ja.md)
 - [異なる復旧経路の保険価値 総括 v1.4](papers/02-recovery/paper-ja.md)
@@ -11,6 +11,6 @@
 
 ChatGPTがモデル・コード・執筆等を大きく支援し、Claude、Geminiの批評を利用した。人間専門家による査読は未実施。実験番号は独立な実証数ではない。本準備では新しい実験を行っていない。英文要約は全文翻訳ではない。元の再現資料および旧稿は検証のため保存している。
 
-[English README](README.md) | [再現資料](reproducibility/README.md) | [公開前確認](RELEASE-CHECKLIST.md)
+[English README](README.md) | [再現資料](reproducibility/README.md) | [公開確認記録](RELEASE-CHECKLIST.md)
 
-著者が許諾できる原著の論文本文・要約・声明・研究説明は [CC BY 4.0](LICENSE-TEXT.md) を採用。コード・データ・図・元ZIPは別途確認する。公開承認は未了。
+著者が許諾できる原著の論文本文・要約・声明・研究説明は [CC BY 4.0](LICENSE-TEXT.md) を採用。コード・データ・図・元ZIPはこのライセンスの対象外とし、原本ZIPは非公開のまま別途確認する。本資料集の公開は著者承認済み。

@@ -9,7 +9,7 @@
 
 > **公開用整形版（2026年12月27日）｜未査読プレプリント候補**
 >
-> 著者：Maybe Meiji。所属：Independent Researcher, Japan。連絡先は公開前に確認する。研究構想は利用者、モデル化・計算・執筆支援はChatGPT。Claude/Geminiの評価はAIによる批評であり、学術誌の査読・採択ではない。v0.2.1の評価はClaude 72/100・Minor Revision、Gemini 78/100・Minor Revision。その後の改訂版v0.2.3は再査読未実施。条件付き掲載候補。 本版は元稿を組版・注記したもので、実験の新規実行や先行文献の追加検証は行っていない。
+> 著者：Maybe Meiji。所属：Independent Researcher, Japan。連絡先メールは非公開とする。研究構想は利用者、モデル化・計算・執筆支援はChatGPT。Claude/Geminiの評価はAIによる批評であり、学術誌の査読・採択ではない。v0.2.1の評価はClaude 72/100・Minor Revision、Gemini 78/100・Minor Revision。その後の改訂版v0.2.3は再査読未実施。条件付き掲載候補。 本版は元稿を組版・注記したもので、実験の新規実行や先行文献の追加検証は行っていない。
 
 ## 要旨
 外生的な資源需要差と頻度依存選択を結合した有限集団モデルにおいて、運用の有限期間完走と行動型の維持を区別する。S14（2700条件×500試行、100期）では、基準条件で頻度依存選択係数bを0から.4に変えると完走率が1.4%から98.2%に上昇するが、需要優位の逆転では100%から3.8%に低下し、同等需要では完走率が構造上bと独立である。追加計算（各4000試行、最大10000期）ではb=.15の完走率が100期32.775%から1000期0%へ、b=.25が76.825%から10000期1.325%へ低下した。b=.4も無期限の存続を保証しない。全条件の感度、固定需要の資源境界、終端指標の選択バイアスを示す。これは信用制度や倫理の創発の証明ではなく、仮定で規定された選択・資源過程の条件付きベンチマークである。非自明な対象は有限期間の確率的な停止分布と状態の乖離に限られる。
@@ -167,7 +167,7 @@ Claudeの本文からの別実装（各20000試行）では、基準のb=.4の�
 8. Tilman, A. R., Plotkin, J. B., & Akçay, E. (2020). Evolutionary games with environmental feedbacks. Nature Communications. https://doi.org/10.1038/s41467-020-14531-6
 9. Piatti, G., et al. (2024). Cooperate or Collapse: Emergence of Sustainable Cooperation in a Society of LLM Agents. NeurIPS. https://papers.nips.cc/paper_files/paper/2024/hash/ca9567d8ef6b2ea2da0d7eed57b933ee-Abstract-Conference.html
 
-公開前の残作業：正式な先行研究比較、全需要条件の時系列・指標感度の追加、公開リポジトリの公開承認、人間研究者の査読、英語本文、著者情報。未公開・未査読。
+今後の研究課題：正式な先行研究比較、全需要条件の時系列・指標感度の追加、人間研究者の査読、英語本文。未査読。
 
 
 ## 図版

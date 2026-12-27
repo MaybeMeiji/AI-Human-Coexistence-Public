@@ -8,7 +8,7 @@ v0.2.2 ｜ 2026年12月27日 ｜ 探索的数理研究・未査読
 
 > **公開用整形版（2026年12月27日）｜未査読プレプリント候補**
 >
-> 著者：Maybe Meiji。所属：Independent Researcher, Japan。連絡先は公開前に確認する。研究構想は利用者、モデル化・計算・執筆支援はChatGPT。Claude/Geminiの評価はAIによる批評であり、学術誌の査読・採択ではない。v0.2の評価はClaude 80/100・Minor Revision、Gemini 94/100・Accept。v0.2.2は指摘対応後の版で、最終版の独立査読は未実施。 本版は元稿を組版・注記したもので、実験の新規実行や先行文献の追加検証は行っていない。
+> 著者：Maybe Meiji。所属：Independent Researcher, Japan。連絡先メールは非公開とする。研究構想は利用者、モデル化・計算・執筆支援はChatGPT。Claude/Geminiの評価はAIによる批評であり、学術誌の査読・採択ではない。v0.2の評価はClaude 80/100・Minor Revision、Gemini 94/100・Accept。v0.2.2は指摘対応後の版で、最終版の独立査読は未実施。 本版は元稿を組版・注記したもので、実験の新規実行や先行文献の追加検証は行っていない。
 
 ### 要旨
 

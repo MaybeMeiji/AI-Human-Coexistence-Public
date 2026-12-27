@@ -15,4 +15,4 @@ The experiment compares six two-channel portfolios under two modeled hazard clas
 - S1–S55 source and reproducibility archive: retained privately pending release clearance.
 
 
-> Unreviewed exploratory work. Substantive use of AI for modeling, code, writing and critique; no independent human peer review. Author confirmation and licensing review required before public release.
+> Unreviewed exploratory work. Substantive use of AI for modeling, code, writing and critique; no independent human peer review. The author authorized this limited release; the underlying source archives remain private pending separate review.
