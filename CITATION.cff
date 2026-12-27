@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you cite the project, identify the individual manuscript title, version, and source, and note that it is an unreviewed exploratory study."
+type: dataset
+title: "AI-Human Coexistence Project: exploratory studies and policy notes"
+authors:
+  - family-names: "Meiji"
+    given-names: "Maybe"
+    affiliation: "Independent Researcher, Japan"
+repository-code: "https://github.com/MaybeMeiji/AI-Human-Coexistence-Public"
+abstract: "Exploratory computational studies of the conditional incentives and failure modes of human-AI coexistence, with a separate normative and policy discussion. Not peer reviewed; no universal guarantee of human protection or prediction of real-world coexistence is established."
+keywords:
+  - "AI safety"
+  - "human-AI coexistence"
+  - "institutional incentives"
+  - "heterogeneous recovery"
