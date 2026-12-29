@@ -15,3 +15,9 @@
 - [x] New repository confirmed Private before preparing migration.
 - [x] Author explicitly authorized public visibility of this limited collection; original source archives remain private. The actual visibility is controlled by GitHub settings.
 - [ ] If pursuing scholarly publication, obtain expert feedback and resolve outstanding math/format limitations of the focused English draft; no submission or journal acceptance is claimed.
+
+## S76–S78 addition (2026-12-29)
+- [x] Release authorized for the v0.3 research note and overview; earlier papers unchanged.
+- [x] Label exploratory study, AI-assisted critique, absence of independent human peer review, and limits of observed effects.
+- [x] Keep private raw answers, code/data and supplementary archives out of this GitHub addition.
+- [ ] A separate Zenodo version or record for this new study has not been published.
