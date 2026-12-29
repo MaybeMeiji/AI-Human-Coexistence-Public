@@ -23,6 +23,12 @@ Research on the conditions for sustainable human–AI coexistence.
 
 The focused English note is an overlapping working draft, not an additional independent study. English summaries are not complete translations.
 
+## Additional LLM response study (S76–S78)
+
+- [Study overview in English](papers/04-llm-cooperation/README.md) · [Full research note v0.3 in Japanese with English abstract](papers/04-llm-cooperation/s76-s78-v0.3.md) (29 December 2026).
+- In hypothetical optional cooperation decisions, three current LLM services distinguished unassessed future benefits from confirmed zero benefits. The study did **not** establish that a research document changed a termination decision into temporary continuation or reduced real-world harm.
+- This new exploratory response study is separate from the earlier computational models and the 27 December Zenodo deposit. Raw answers, code/data and reproduction archives are retained privately; this is a text-only addition.
+
 ## Supporting studies
 
 | Study | Japanese paper | English summary |
