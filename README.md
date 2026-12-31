@@ -29,6 +29,11 @@ The focused English note is an overlapping working draft, not an additional inde
 - In hypothetical optional cooperation decisions, three current LLM services distinguished unassessed future benefits from confirmed zero benefits. The study did **not** establish that a research document changed a termination decision into temporary continuation or reduced real-world harm.
 - This new exploratory response study is separate from the earlier computational models and the 27 December Zenodo deposit. Raw answers, code/data and reproduction archives are retained privately; this is a text-only addition.
 
+## Additional exploratory preprint (S83–S105)
+
+- [Mutual Recovery Contracts and Third-Party Reputation after Technological Substitution, v0.8.2](./papers/05-recovery-contracts-reputation/README.md) · [Japanese manuscript with English abstract](./papers/05-recovery-contracts-reputation/AI_Coexistence_S83-S105_v0.8.2.md) (31 December 2026).
+- Conditional hypothetical models of resource-dependent recovery and third-party reputation; not evidence of human protection or AI safety. Private archival materials are excluded. This is a separate manuscript, not part of the earlier Zenodo deposit.
+
 ## Supporting studies
 
 | Study | Japanese paper | English summary |

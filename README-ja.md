@@ -26,3 +26,9 @@ Zenodoは本文・要約・声明など21ファイルのテキスト版を保存
 [English README](README.md) | [再現資料](reproducibility/README.md) | [公開確認記録](RELEASE-CHECKLIST.md)
 
 著者が許諾できる原著の論文本文・要約・声明・研究説明は [CC BY 4.0](LICENSE-TEXT.md) を採用。コード・データ・図・元ZIPはこのライセンスの対象外とし、原本ZIPは非公開のまま別途確認する。本資料集の公開は著者承認済み。
+
+
+## 追加の探索的プレプリント（S83–S105）
+
+- [技術代替後の相互復旧契約と第三者信用 v0.8.2（日本語本文・英文要旨）](papers/05-recovery-contracts-reputation/AI_Coexistence_S83-S105_v0.8.2.md)（2026年12月31日、未査読）。
+- 仮想モデルの条件付き結果であり、人間保護・AI安全性の実証ではありません。回答原文・非公開検証資料は除外しています。既存のZenodo収録論文とは別の論文です。
