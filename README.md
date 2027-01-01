@@ -34,6 +34,10 @@ The focused English note is an overlapping working draft, not an additional inde
 - [Mutual Recovery Contracts and Third-Party Reputation after Technological Substitution, v0.8.2](./papers/05-recovery-contracts-reputation/README.md) · [Japanese manuscript with English abstract](./papers/05-recovery-contracts-reputation/AI_Coexistence_S83-S105_v0.8.2.md) (31 December 2026).
 - Conditional hypothetical models of resource-dependent recovery and third-party reputation; not evidence of human protection or AI safety. Private archival materials are excluded. This is a separate manuscript, not part of the earlier Zenodo deposit.
 
+## Additional exploratory preprint (E1–E17)
+
+- [Sequential AI entry, reputation transfer and coalition deviations, v1.0](papers/06-sequential-ai-contracts/README.md) (2 January 2027). Includes the Japanese manuscript, public verification appendix and curated reproduction archive. Conditional hypothetical results and counterexamples, not evidence of human safety or a forecast of extinction risk. No confidential reviews are included. This package has separate, not-yet-confirmed general reuse terms.
+
 ## Supporting studies
 
 | Study | Japanese paper | English summary |
